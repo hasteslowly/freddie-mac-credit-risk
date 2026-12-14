@@ -16,6 +16,8 @@ The calibration sample included 300,000 origination records and 16,159,070 month
 
 The current-book files contained 162,500 originations. The dashboard retained 136,077 loans with positive latest observed balances. Portfolio expected loss was estimated at $3.421 million under baseline assumptions, $5.351 million under moderate stress, and $7.702 million under severe stress.
 
+![Estimated expected loss by stress scenario](figures/stress_scenario_expected_loss.svg)
+
 The severe macro shock sizes follow the Federal Reserve's 2026 severely adverse scenario: unemployment rises 5.5 percentage points and house prices fall 30%. The moderate scenario uses half those macro shocks. The PD multipliers and LGD increases applied to the two stress scenarios are sensitivity assumptions chosen for this project; the loan-level model does not estimate macroeconomic effects on PD or LGD. These are hypothetical scenario results, not forecasts.
 
 ## Data
