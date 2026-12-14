@@ -75,3 +75,10 @@ The LGD model has weak holdout fit, and the default sample is small relative to 
 
 - Freddie Mac, [Single-Family Loan-Level Dataset](https://www.freddiemac.com/research/datasets/sf-loanlevel-dataset).
 - Federal Reserve Board, [2026 Stress Test Scenarios](https://www.federalreserve.gov/publications/2026-stress-test-scenarios.htm).
+
+
+## Model validation chart
+
+![PD and LGD model validation summary](model_validation.svg)
+
+The PD chart compares held-out AUC for logistic regression (0.865) and random forest (0.628); 0.50 is random ranking. LGD holdout R² is 0.082 from 193 usable observations, indicating weak fit.
