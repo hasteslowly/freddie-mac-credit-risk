@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="70" y="58" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#172b4d">Estimated portfolio expected loss by scenario</text>
+<text x="70" y="91" font-family="Arial,sans-serif" font-size="15" fill="#526581">Freddie Mac current book | approximate project estimates</text>
+<line x1="290" y1="130" x2="290" y2="430" stroke="#aab7c8" stroke-width="1"/>
+<line x1="290" y1="430" x2="880" y2="430" stroke="#aab7c8" stroke-width="1"/>
+<g font-family="Arial,sans-serif" font-size="13" fill="#526581">
+<text x="284" y="456">$0m</text><text x="414" y="456">$2m</text><text x="544" y="456">$4m</text><text x="674" y="456">$6m</text><text x="804" y="456">$8m</text>
+</g>
+<g stroke="#dce3ed" stroke-width="1"><line x1="420" y1="130" x2="420" y2="430"/><line x1="550" y1="130" x2="550" y2="430"/><line x1="680" y1="130" x2="680" y2="430"/><line x1="810" y1="130" x2="810" y2="430"/></g>
+<g font-family="Arial,sans-serif" font-size="17" fill="#172b4d"><text x="78" y="190">Baseline</text><text x="78" y="285">Moderate stress</text><text x="78" y="380">Severe stress</text></g>
+<rect x="290" y="155" width="222" height="52" rx="7" fill="#3a78b4"/><rect x="290" y="250" width="348" height="52" rx="7" fill="#e6a23c"/><rect x="290" y="345" width="501" height="52" rx="7" fill="#c95656"/>
+<g font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#172b4d"><text x="525" y="188">$3.42m</text><text x="651" y="283">$5.35m</text><text x="804" y="378">$7.70m</text></g>
+<text x="70" y="500" font-family="Arial,sans-serif" font-size="13" fill="#526581">Moderate/severe macro shocks follow the 2026 Fed scenario framework. PD multipliers and LGD add-ons are project assumptions.</text>
+<text x="70" y="523" font-family="Arial,sans-serif" font-size="13" fill="#526581">These are sensitivity results, not forecasts; LGD estimates have substantial uncertainty.</text>
+</svg>
