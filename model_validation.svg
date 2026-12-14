@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="1000" height="620" fill="#f7f9fc"/>
+<text x="60" y="52" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#172b4d">Model validation summary</text>
+<text x="60" y="82" font-family="Arial,sans-serif" font-size="14" fill="#526581">Held-out evaluation | calibration sample: 300,000 origination records</text>
+<text x="65" y="135" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172b4d">Probability of default (PD): AUC</text>
+<text x="65" y="160" font-family="Arial,sans-serif" font-size="13" fill="#526581">Higher AUC means better ranking of defaults above non-defaults. 0.50 is random ranking.</text>
+<line x1="280" y1="205" x2="850" y2="205" stroke="#d7e0eb"/>
+<line x1="280" y1="205" x2="280" y2="365" stroke="#aab7c8"/>
+<line x1="565" y1="195" x2="565" y2="365" stroke="#8393a8" stroke-dasharray="6 5"/>
+<line x1="850" y1="205" x2="850" y2="365" stroke="#d7e0eb"/>
+<text x="270" y="388" font-family="Arial,sans-serif" font-size="12" fill="#526581">0.0</text><text x="554" y="388" font-family="Arial,sans-serif" font-size="12" fill="#526581">0.5</text><text x="840" y="388" font-family="Arial,sans-serif" font-size="12" fill="#526581">1.0</text>
+<text x="70" y="250" font-family="Arial,sans-serif" font-size="15" fill="#172b4d">Logistic regression</text><rect x="280" y="226" width="493.05" height="38" rx="5" fill="#3a78b4"/><text x="785" y="251" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#172b4d">0.865</text>
+<text x="70" y="320" font-family="Arial,sans-serif" font-size="15" fill="#172b4d">Random forest</text><rect x="280" y="296" width="357.96" height="38" rx="5" fill="#8a9bb0"/><text x="650" y="321" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#172b4d">0.628</text>
+<line x1="60" y1="425" x2="940" y2="425" stroke="#d7e0eb"/>
+<text x="65" y="470" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#172b4d">Loss given default (LGD): holdout R²</text>
+<text x="65" y="495" font-family="Arial,sans-serif" font-size="13" fill="#526581">R² shows how much outcome variation the model explains; values nearer 1 indicate better fit.</text>
+<rect x="280" y="530" width="570" height="24" rx="4" fill="#e3e9f0"/><rect x="280" y="530" width="46.74" height="24" rx="4" fill="#d28c43"/><text x="342" y="548" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#172b4d">0.082</text>
+<text x="280" y="578" font-family="Arial,sans-serif" font-size="12" fill="#526581">0.0</text><text x="834" y="578" font-family="Arial,sans-serif" font-size="12" fill="#526581">1.0</text>
+<text x="60" y="608" font-family="Arial,sans-serif" font-size="12" fill="#526581">LGD fit is weak; calculated from 193 usable historical loss observations.</text>
+</svg>
