@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+project/data/raw/
+data/raw/
+outputs/
+*.parquet
+sample_orig_*.txt
+sample_perf_*.txt
